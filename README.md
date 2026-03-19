@@ -32,12 +32,13 @@ Architecture
 <img width="1152" height="779" alt="auth8" src="https://github.com/user-attachments/assets/32ce8338-aca0-406d-8d56-88e0bcb599cb" />
 
 Features
-1.Live Update
-2.Cross Platform Adaptability
-3.Interactive Log Analysis
-4.Real-Time WebSocket Communication
-5.Reactive UI
-6.Enhanced Incident Analysis
+
+1. Live Update
+2. Cross Platform Adaptability
+3. Interactive Log Analysis
+4. Real-Time WebSocket Communication
+5. Reactive UI
+6. Enhanced Incident Analysis
 
 Illustrations
 <img width="822" height="321" alt="Screenshot (814)" src="https://github.com/user-attachments/assets/e9efecdd-86a5-4c90-9f76-3efc9772b3ad" />
@@ -45,7 +46,35 @@ Illustrations
 <img width="807" height="620" alt="Screenshot (815)" src="https://github.com/user-attachments/assets/83ac546a-ba5f-42f5-8c13-e356da166b1b" />
 
 Tech Stack Used
-1. <img width="79" height="28" alt="image" src="https://github.com/user-attachments/assets/9a12a2d5-fba4-4ced-b1c5-d06ddab40dab" /> https://camo.githubusercontent.com/39a1b2892a1bc54eabc495681cdcff675dd25e97d747a980ba8042d5fb20e5a9/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f446172742d3031373543323f7374796c653d666f722d7468652d6261646765266c6f676f3d64617274266c6f676f436f6c6f723d7768697465 
+1. <img width="79" height="28" alt="image" src="https://github.com/user-attachments/assets/9a12a2d5-fba4-4ced-b1c5-d06ddab40dab" />
+2. <img width="102" height="28" alt="image" src="https://github.com/user-attachments/assets/d47907ec-63c1-4567-acdd-856fbdf51a84" />
+3. <img width="98" height="28" alt="image" src="https://github.com/user-attachments/assets/24a68453-0659-44a2-a593-3074e5c9c89e" />
+4. <img width="101" height="28" alt="image" src="https://github.com/user-attachments/assets/b31b5617-3f36-409a-b19a-82d5402d5616" />
+5. <img width="86" height="28" alt="image" src="https://github.com/user-attachments/assets/daa9af5f-caa8-470a-a4ed-4f735e19b7af" />
+6. <img width="88" height="28" alt="image" src="https://github.com/user-attachments/assets/c65fad50-abbb-446a-bf37-59b3ed2c897d" />
+7. <img width="109" height="28" alt="image" src="https://github.com/user-attachments/assets/a94e0a13-b9c1-4b51-abf0-b2860a1190cf" />
+8. <img width="144" height="28" alt="image" src="https://github.com/user-attachments/assets/bc97a2a0-c44b-4458-a55b-ebdf701ff816" />
+9. <img width="86" height="28" alt="image" src="https://github.com/user-attachments/assets/f0cb0583-9483-4a25-a6c6-729dae90892e" />
+
+Members
+1. Ayan Gupta (23BCY10295)
+2. Pranjal Mehra (23BCY10200)
+3. Aastha Purohit (23BCY10354)
+4. Nandani Tripathi (23BCY10180)
+5. Cheruvu Surya Sai Anushka (23BCY10213)
+
+Mentors
+
+Dr Hemraj S. Lamkuche
+
+
+
+
+
+
+
+
+
 
 
 
