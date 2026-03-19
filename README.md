@@ -1,0 +1,2 @@
+# Identification-and-Authentication-Failure-OWASP-TOP-10-
+The project titledIdentification Authentication Failure addresses security vulnerabilities related to authentication processes by building a comprehensive web analyzer. The solution utilizes Dart for a frontend application, Python FastAPI for a backend API, React for additional functional components like logging and handling authentication failures
